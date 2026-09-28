@@ -1,0 +1,14 @@
+{
+  "total_cities": 337,
+  "success": 337,
+  "avg_mae": 1.5884,
+  "median_mae": 1.511,
+  "pct_mae_le_2": 85.8,
+  "mae_distribution": {
+    "le_1": 36,
+    "le_1.5": 165,
+    "le_2": 289,
+    "le_3": 319,
+    "gt_3": 18
+  }
+}
